@@ -1,0 +1,69 @@
+{
+    "dataset_name": "trx-10k.csv",
+    "dataset_shape": {
+        "rows": 10000,
+        "columns": 6
+    },
+    "column_metadata": {
+        "status": {
+            "original_dtype": "object",
+            "semantic_type": "categorical",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_count": 6,
+            "cardinality_percentage": 0.06,
+            "repeated_value_count": 9994,
+            "memory_usage_bytes": 626264
+        },
+        "time": {
+            "original_dtype": "object",
+            "semantic_type": "datetime",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_count": 1724,
+            "cardinality_percentage": 17.24,
+            "repeated_value_count": 8276,
+            "memory_usage_bytes": 760000
+        },
+        "card_type": {
+            "original_dtype": "object",
+            "semantic_type": "categorical",
+            "missing_count": 311,
+            "missing_percentage": 3.11,
+            "unique_count": 10,
+            "cardinality_percentage": 0.1,
+            "repeated_value_count": 9990,
+            "memory_usage_bytes": 624961
+        },
+        "city": {
+            "original_dtype": "object",
+            "semantic_type": "categorical",
+            "missing_count": 116,
+            "missing_percentage": 1.16,
+            "unique_count": 14,
+            "cardinality_percentage": 0.14,
+            "repeated_value_count": 9986,
+            "memory_usage_bytes": 623587
+        },
+        "amount": {
+            "original_dtype": "float64",
+            "semantic_type": "numeric",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_count": 52,
+            "cardinality_percentage": 0.52,
+            "repeated_value_count": 9948,
+            "memory_usage_bytes": 80000
+        },
+        "id": {
+            "original_dtype": "int64",
+            "semantic_type": "identifier",
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_count": 99,
+            "cardinality_percentage": 0.99,
+            "repeated_value_count": 9901,
+            "memory_usage_bytes": 80000
+        }
+    }
+}

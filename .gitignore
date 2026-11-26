@@ -1,0 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+profiling_backup.py
+.git-empty-backup/
+data/
