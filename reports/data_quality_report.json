@@ -43,18 +43,14 @@
             "q3": 914465.0,
             "iqr": 914364.5,
             "potential_outliers": 295
-        },
-        "id": {
-            "minimum": 1.0,
-            "maximum": 100.0,
-            "mean": 50.06,
-            "median": 50.0,
-            "standard_deviation": 28.87,
-            "q1": 25.0,
-            "q3": 74.0,
-            "iqr": 49.0,
-            "potential_outliers": 0
         }
+    },
+    "id_analysis": {
+        "total_records": 10000,
+        "unique_ids": 99,
+        "duplicate_ids": 9901,
+        "missing_ids": 0,
+        "uniqueness_percentage": 0.99
     },
     "datetime_analysis": {
         "time": {
@@ -110,5 +106,36 @@
                 "TEHRAN": 403
             }
         }
-    }
+    },
+    "category_inconsistencies": {
+        "status": {
+            "success": [
+                "Success",
+                "success"
+            ],
+            "fail": [
+                "FAIL",
+                "fail"
+            ]
+        },
+        "card_type": {
+            "visa": [
+                "VISA",
+                "Visa",
+                "visa"
+            ]
+        },
+        "city": {
+            "tehran": [
+                "TEHRAN",
+                "Tehran",
+                "Tehran "
+            ],
+            "karaj": [
+                "Karaj",
+                "karaj"
+            ]
+        }
+    },
+    "potential_pii": {}
 }
