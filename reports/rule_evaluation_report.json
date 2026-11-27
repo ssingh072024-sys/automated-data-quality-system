@@ -1,0 +1,40 @@
+{
+    "summary": {
+        "total_rules": 6,
+        "passed_rules": 3,
+        "warning_rules": 3,
+        "failed_rules": 0
+    },
+    "rule_results": [
+        {
+            "rule_name": "Missing Values Check",
+            "status": "WARNING",
+            "message": "427 missing cells detected."
+        },
+        {
+            "rule_name": "Duplicate Records Check",
+            "status": "PASS",
+            "message": "No duplicate records detected."
+        },
+        {
+            "rule_name": "ID Uniqueness Check",
+            "status": "WARNING",
+            "message": "9901 repeated ID occurrences detected. Only 99 unique IDs found among 10000 records."
+        },
+        {
+            "rule_name": "Category Inconsistency Check",
+            "status": "WARNING",
+            "message": "Category inconsistencies detected in 3 columns: status, card_type, city."
+        },
+        {
+            "rule_name": "Potential PII Detection",
+            "status": "PASS",
+            "message": "No potential PII detected."
+        },
+        {
+            "rule_name": "Datetime Validation Check",
+            "status": "PASS",
+            "message": "All datetime values are valid. No missing dates detected."
+        }
+    ]
+}
