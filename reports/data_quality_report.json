@@ -1,0 +1,114 @@
+{
+    "missing_values": {
+        "total_missing_cells": 427,
+        "columns": {
+            "status": {
+                "missing_count": 0,
+                "missing_percentage": 0.0
+            },
+            "time": {
+                "missing_count": 0,
+                "missing_percentage": 0.0
+            },
+            "card_type": {
+                "missing_count": 311,
+                "missing_percentage": 3.11
+            },
+            "city": {
+                "missing_count": 116,
+                "missing_percentage": 1.16
+            },
+            "amount": {
+                "missing_count": 0,
+                "missing_percentage": 0.0
+            },
+            "id": {
+                "missing_count": 0,
+                "missing_percentage": 0.0
+            }
+        }
+    },
+    "duplicate_records": {
+        "total_duplicate_rows": 0,
+        "duplicate_percentage": 0.0
+    },
+    "numeric_analysis": {
+        "amount": {
+            "minimum": -999999.0,
+            "maximum": 9999999999.0,
+            "mean": 295473459.58,
+            "median": 343679.0,
+            "standard_deviation": 1692034975.78,
+            "q1": 100.5,
+            "q3": 914465.0,
+            "iqr": 914364.5,
+            "potential_outliers": 295
+        },
+        "id": {
+            "minimum": 1.0,
+            "maximum": 100.0,
+            "mean": 50.06,
+            "median": 50.0,
+            "standard_deviation": 28.87,
+            "q1": 25.0,
+            "q3": 74.0,
+            "iqr": 49.0,
+            "potential_outliers": 0
+        }
+    },
+    "datetime_analysis": {
+        "time": {
+            "valid_dates": 10000,
+            "invalid_dates": 0,
+            "missing_dates": 0,
+            "earliest_date": "2025-09-01 00:00:00",
+            "latest_date": "2025-09-30 23:59:00"
+        }
+    },
+    "categorical_analysis": {
+        "status": {
+            "unique_values": 6,
+            "missing_values": 0,
+            "top_categories": {
+                "fail": 3964,
+                "success": 3922,
+                "failed": 1181,
+                "Success": 493,
+                "FAIL": 221,
+                "succeed": 219
+            }
+        },
+        "card_type": {
+            "unique_values": 10,
+            "missing_values": 311,
+            "top_categories": {
+                "Visa": 2358,
+                "Discover": 1647,
+                "MasterCard": 1445,
+                "Amex": 1263,
+                "MastCard": 1000,
+                "Vsa": 801,
+                "Master-Card": 595,
+                "nan": 311,
+                "visa": 206,
+                "Master Card": 194
+            }
+        },
+        "city": {
+            "unique_values": 14,
+            "missing_values": 116,
+            "top_categories": {
+                "Tehran": 2063,
+                "Tabriz": 1368,
+                "Isfahan": 1073,
+                "Mashhad": 900,
+                "Shiraz": 727,
+                "Qom": 669,
+                "Karaj": 642,
+                "Ahvaz": 632,
+                "THR": 409,
+                "TEHRAN": 403
+            }
+        }
+    }
+}
